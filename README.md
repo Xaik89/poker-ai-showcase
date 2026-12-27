@@ -1,6 +1,8 @@
 # Poker AI Lab
 
-A research project on no-limit Texas Hold'em: training agents for an imperfect-information game, measuring them honestly, and detecting bots.
+I used to play poker professionally. I started this project as a hobby and now lead the research behind a paper we’re writing on no-limit Texas Hold’em. Our goal is a single agent that can play heads-up, six-max cash games and tournaments. We still evaluate each format separately.
+
+We built a reinforcement learning environment for self-play and a benchmark that compares policies on identical deals. In one six-max experiment, the search agent earned **+5.61 ± 0.49 bb/100** against five copies of a particular opponent. In a separate heads-up match against Slumbot, **+0.49 ± 5.09 bb/100** left the outcome unresolved. The [results table](#selected-results) explains the setups and limitations.
 
 **[Run the offline examples →](examples/)** Compare two agents on matched cases, generate a confidence-interval report, or train a three-card Kuhn poker policy and check both players against exact best responses. The examples include an optional batched PyTorch evaluator and [tests](examples/test_lab.py).
 
