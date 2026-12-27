@@ -7,17 +7,22 @@ from pathlib import Path
 from .benchmark import Protocol, canonical, collect, digest, summarize
 
 
+SCHEMA = 2  # Receipts include the frozen arm and policy assignment.
+
+
 def build(protocol):
     rows = collect(protocol)
     summary = summarize(protocol, rows)
-    manifest = {"schema": 1, "rows": digest(rows), "summary": digest(summary)}
+    manifest = {"schema": SCHEMA, "rows": digest(rows), "summary": digest(summary)}
     return {"manifest": manifest, "summary": summary, "episodes": rows}
 
 
 def verify(bundle, *, regenerate=False):
+    if bundle["manifest"]["schema"] != SCHEMA:
+        raise ValueError("Unsupported bundle schema. Regenerate with this version.")
     rows, summary = bundle["episodes"], bundle["summary"]
     protocol = Protocol(**summary["protocol"])
-    expected = {"schema": 1, "rows": digest(rows), "summary": digest(summary)}
+    expected = {"schema": SCHEMA, "rows": digest(rows), "summary": digest(summary)}
     if bundle["manifest"] != expected:
         raise ValueError("Digest mismatch")
     if canonical(summarize(protocol, rows)) != canonical(summary):

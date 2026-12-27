@@ -25,7 +25,14 @@ class ScoreTest(unittest.TestCase):
         self.assertAlmostEqual(result['paired_b_minus_a']['bb']['b_minus_a']['se'], 100*math.sqrt(20/3/4))
         # T=4, N=k=2, mean=0, sample variance=2.
         self.assertAlmostEqual(result['trigger_replay']['bb']['se_bb100'], 50)
+        self.assertEqual(result['trigger_replay']['bb']['fixed_tape_se_bb100'], 0)
         self.assertAlmostEqual(result['mde_bb100'], 7.3121, places=3)
+
+    def test_trigger_sampling_without_replacement(self):
+        result = score.trigger(self.a, range(4), self.b[:2], range(4), [0, 1])
+        # Four triggers, two replayed, sample variance 2 and sampling fraction 1/2.
+        self.assertAlmostEqual(result['bb']['fixed_tape_se_bb100'], 100*math.sqrt(.5))
+        self.assertAlmostEqual(result['bb']['se_bb100'], 100)
 
     def test_incomplete_duplicate_and_state_mismatch_rejected(self):
         with self.assertRaises(ValueError): score.paired(self.a, self.b[:-1], range(4))
