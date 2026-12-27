@@ -78,7 +78,10 @@ def test_cross_fitting_groups_all_rotations():
 def test_multiway_mask_and_observation_isolation():
     first, second = TableEnv(), TableEnv()
     a = first.reset(deck=list(range(52)))
-    b = second.reset(deck=[0, 1] + list(range(51, 1, -1)))
+    changed_hole = TableEnv().reset(deck=[0, 1] + list(range(51, 1, -1)))
+    assert a == changed_hole
+    # Preserve both hands for the turn switch, change only the future board.
+    b = second.reset(deck=[0, 1, 2, 3] + list(range(51, 3, -1)))
     assert a == b
     assert a.mask == (True, False, True, True)
     a.observation.stacks[0] = 0
@@ -118,3 +121,12 @@ def test_uncontested_short_blind_runs_out_without_decision():
 def test_forced_antes_can_end_a_hand():
     turn = TableEnv((3, 4, 5), ante=5).reset(seed=0)
     assert turn.terminated and not any(turn.mask) and sum(turn.rewards) == 0
+
+
+def test_rendered_trace_has_two_pots_and_no_unrevealed_cards():
+    from xml.etree import ElementTree
+    from pokerlab.trace import render, trace
+    _, history, rewards = trace()
+    assert rewards == (2000, 1000, -3000)
+    assert [len(record[0].board) for record in history] == [0, 0, 0, 3, 3, 4, 4, 5, 5]
+    ElementTree.fromstring(render())

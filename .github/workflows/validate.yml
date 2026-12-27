@@ -30,6 +30,7 @@ jobs:
         run: cd examples && python -m unittest -v test_lab
       - name: Reproduce both synthetic panels
         run: |
+          python -m pokerlab.trace | diff -u docs/showdown.svg -
           for seats in 2 6; do
             python -m pokerlab.report --seats "$seats" --out "dist/$seats"
             python -m pokerlab.report --verify "dist/$seats/bundle.json"
@@ -81,8 +82,9 @@ jobs:
             python -m pokerlab.report --verify "dist/$seats/bundle.json"
           done
           cd dist
+          cp ../docs/showdown.svg .
           echo "$GITHUB_SHA" > commit.txt
-          sha256sum */*.json source.zip commit.txt > SHA256SUMS
+          sha256sum */*.json showdown.svg source.zip commit.txt > SHA256SUMS
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: offline-lab-${{ github.sha }}
