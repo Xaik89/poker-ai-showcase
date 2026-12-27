@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 458" role="img"><title>UniversalNet research | Later checkpoint minus earlier checkpoint by stack depth</title><rect width="960" height="458" rx="17" fill="#101d30"/><g font-family="DejaVu Sans,sans-serif" fill="#e7f1f6">
+<text x="36" y="43" font-size="23" fill="white" font-weight="bold">UniversalNet   /   Does more training help at every depth?</text>
+<text x="36" y="76" font-size="16" fill="#b3c9dd" >Heads-up    ·    Change in bb/100 against four fixed opponents    ·    Whiskers show ±1 SE</text>
+<text x="143" y="125" font-size="18" fill="#e7f1f6" font-weight="bold">42.5k → 60k steps</text>
+<path d="M170 150v251" stroke="#284055"/>
+<text x="170" y="423" font-size="13" fill="#bbcfe0" text-anchor="middle">-2</text>
+<path d="M210 150v251" stroke="#95a6b7"/>
+<text x="210" y="423" font-size="13" fill="#bbcfe0" text-anchor="middle">0</text>
+<path d="M310 150v251" stroke="#284055"/>
+<text x="310" y="423" font-size="13" fill="#bbcfe0" text-anchor="middle">5</text>
+<path d="M410 150v251" stroke="#284055"/>
+<text x="410" y="423" font-size="13" fill="#bbcfe0" text-anchor="middle">10</text>
+<text x="36" y="178" font-size="16" fill="#e7f1f6" >10 BB</text>
+<rect x="210" y="164" width="210" height="16" fill="#53ded1" rx="3"/>
+<path d="M417.2 172H422.8M417.2 167v10M422.8 167v10" stroke="white" stroke-width="1.5"/>
+<text x="495" y="178" font-size="16" fill="#53ded1" text-anchor="end">+10.50</text>
+<text x="36" y="218" font-size="16" fill="#e7f1f6" >30 BB</text>
+<rect x="197.4" y="204" width="12.6" height="16" fill="#ffad74" rx="3"/>
+<path d="M187 212H207.8M187 207v10M207.8 207v10" stroke="white" stroke-width="1.5"/>
+<text x="495" y="218" font-size="16" fill="#ffad74" text-anchor="end">-0.63</text>
+<text x="36" y="258" font-size="16" fill="#e7f1f6" >100 BB</text>
+<rect x="210" y="244" width="41.2" height="16" fill="#53ded1" rx="3"/>
+<path d="M239.39999999999998 252H263M239.39999999999998 247v10M263 247v10" stroke="white" stroke-width="1.5"/>
+<text x="495" y="258" font-size="16" fill="#53ded1" text-anchor="end">+2.06</text>
+<text x="36" y="298" font-size="16" fill="#e7f1f6" >200 BB</text>
+<rect x="210" y="284" width="43" height="16" fill="#53ded1" rx="3"/>
+<path d="M234.4 292H271.6M234.4 287v10M271.6 287v10" stroke="white" stroke-width="1.5"/>
+<text x="495" y="298" font-size="16" fill="#53ded1" text-anchor="end">+2.15</text>
+<text x="36" y="338" font-size="16" fill="#e7f1f6" >300 BB</text>
+<rect x="206.8" y="324" width="3.2" height="16" fill="#ffad74" rx="3"/>
+<path d="M185.8 332H227.8M185.8 327v10M227.8 327v10" stroke="white" stroke-width="1.5"/>
+<text x="495" y="338" font-size="16" fill="#ffad74" text-anchor="end">-0.16</text>
+<text x="36" y="391" font-size="16" fill="#e7f1f6" >Mean</text>
+<rect x="210" y="377" width="55.599999999999994" height="16" fill="#53ded1" rx="3"/>
+<path d="M259.20000000000005 385H272M259.20000000000005 380v10M272 380v10" stroke="white" stroke-width="1.5"/>
+<text x="495" y="391" font-size="16" fill="#53ded1" text-anchor="end">+2.78</text>
+<text x="585" y="125" font-size="18" fill="#e7f1f6" font-weight="bold">60k → 80k steps</text>
+<path d="M612 150v251" stroke="#284055"/>
+<text x="612" y="423" font-size="13" fill="#bbcfe0" text-anchor="middle">-2</text>
+<path d="M652 150v251" stroke="#95a6b7"/>
+<text x="652" y="423" font-size="13" fill="#bbcfe0" text-anchor="middle">0</text>
+<path d="M752 150v251" stroke="#284055"/>
+<text x="752" y="423" font-size="13" fill="#bbcfe0" text-anchor="middle">5</text>
+<path d="M852 150v251" stroke="#284055"/>
+<text x="852" y="423" font-size="13" fill="#bbcfe0" text-anchor="middle">10</text>
+<rect x="622" y="164" width="30" height="16" fill="#ffad74" rx="3"/>
+<path d="M619.8 172H624.2M619.8 167v10M624.2 167v10" stroke="white" stroke-width="1.5"/>
+<text x="937" y="178" font-size="16" fill="#ffad74" text-anchor="end">-1.50</text>
+<rect x="652" y="204" width="72.8" height="16" fill="#53ded1" rx="3"/>
+<path d="M715.5999999999999 212H734M715.5999999999999 207v10M734 207v10" stroke="white" stroke-width="1.5"/>
+<text x="937" y="218" font-size="16" fill="#53ded1" text-anchor="end">+3.64</text>
+<rect x="646.6" y="244" width="5.4" height="16" fill="#ffad74" rx="3"/>
+<path d="M634.6 252H658.6M634.6 247v10M658.6 247v10" stroke="white" stroke-width="1.5"/>
+<text x="937" y="258" font-size="16" fill="#ffad74" text-anchor="end">-0.27</text>
+<rect x="652" y="284" width="23.2" height="16" fill="#53ded1" rx="3"/>
+<path d="M657.6 292H692.8000000000001M657.6 287v10M692.8000000000001 287v10" stroke="white" stroke-width="1.5"/>
+<text x="937" y="298" font-size="16" fill="#53ded1" text-anchor="end">+1.16</text>
+<rect x="652" y="324" width="8.4" height="16" fill="#53ded1" rx="3"/>
+<path d="M638 332H682.8M638 327v10M682.8 327v10" stroke="white" stroke-width="1.5"/>
+<text x="937" y="338" font-size="16" fill="#53ded1" text-anchor="end">+0.42</text>
+<rect x="652" y="377" width="13.799999999999999" height="16" fill="#53ded1" rx="3"/>
+<path d="M659.4 385H672.1999999999999M659.4 380v10M672.1999999999999 380v10" stroke="white" stroke-width="1.5"/>
+<text x="937" y="391" font-size="16" fill="#53ded1" text-anchor="end">+0.69</text>
+<path d="M36 359H924" stroke="#456077"/></g></svg>

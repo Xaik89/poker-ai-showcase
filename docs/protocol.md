@@ -54,19 +54,21 @@ delta = summarize(spec, rows)["paired"]["b_minus_a"]
 assert delta["mean"] == delta["se"] == 0
 ```
 
-For a local comparison, pass your own two stateless callbacks to `collect`. Each receives the current turn and a local random generator and returns `(move, raise_to)`. Use zero for the second argument unless raising. Keep weights and training artifacts outside this repository. The exact-zero check above is a wiring test. Independent action streams are the CLI default.
+For a local comparison, declare versioned IDs such as `Protocol(deals=32, seats=6, policy_a="left-v1", policy_b="right-v1")` and pass your own two stateless callbacks to `collect`. Each receives the current turn and a local random generator and returns `(move, raise_to)`. Use zero for the second argument unless raising. Keep weights and training artifacts outside this repository. The exact-zero check above is a wiring test. Independent action streams are the CLI default.
 
 ## 3. Score at the deal level
 
 For deal *d*, take the mean focal-seat payout in big blinds across all rotations for each arm. Subtract A from B on that same deal. Report 100 times the mean of those differences and 100 times their sample standard deviation divided by the square root of the number of independent deals. Positive values favor B. The displayed interval is a normal approximation. With small samples or rare large pots its coverage may be poor.
 
 - The [scorecard](../pokerlab/score.py) also accepts raw and raked payouts from an external evaluation. They coincide in this demo. Local decision rollouts use a separate, caller-supplied contrast clustered by source hand.
-- Trigger subsampling assumes the replay IDs were uniformly sampled from a prespecified trigger set and the delta outside that set is zero.
+- Trigger subsampling assumes the replay IDs were uniformly sampled from a prespecified trigger set and the delta outside that set is zero. `fixed_tape_se_bb100` measures uncertainty from subsampling this fixed panel. It reaches zero at full replay. Uncertainty over fresh deals remains a separate question.
 - A chance correction uses the mean of all supplied equally likely outcomes minus the realized outcome. Its validity depends on how the values were constructed. This is a chance-only component, with no full AIVAT claim.
 - [Cross-fitting](../pokerlab/variance.py) requires controls with known zero mean. Fit the coefficient on even deal IDs and apply it to odd deals, then reverse the split. IDs must be assigned independently of outcomes. Neither this step nor the chance correction runs implicitly in the raw CLI comparison.
 - The MDE calculation uses a two-sided normal approximation, 5% significance and 80% power by default. Specify the comparison family before inspecting outcomes. Reserve fresh deals for confirmation after model selection.
 
 ## 4. Audit a bundle
+
+Regenerate older bundles for receipt schema 2. Each row binds the arm to its declared policy ID. Replay checks the field sampler and legal actions but cannot authenticate the implementation of a custom policy. Store a model or code digest with the run when that provenance matters.
 
 The [CLI](../pokerlab/report.py) saves a compact summary and a full bundle. Every episode contains a deal/seat/arm key, a digest of the initial conditions, an action log and the payout vector. Verification checks the manifest, exact roster, acting seat, legality, termination, conservation of chips and score. It regenerates the actions for the included sampler. Custom callbacks can use `validate` to replay recorded actions without rerunning inference.
 
