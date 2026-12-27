@@ -11,7 +11,8 @@ class HeadsUpEnv(gym.Env):
     """One step covers seat zero's decision and any intervening seat-one actions.
 
     Pass a callable opponent(features, mask, rng) to override the test sampler.
-    Actions are masked. Illegal actions raise before the engine applies them.
+    Illegal seat-zero moves leave the episode unchanged. Opponent failures
+    invalidate the episode because seat zero's move has already been applied.
     """
     metadata = {"render_modes": []}
 
@@ -40,14 +41,19 @@ class HeadsUpEnv(gym.Env):
 
     def step(self, action):
         g = self._game
-        if g is None or g.done:
+        if g is None or g.done or g.to_act != 0:
             raise RuntimeError("Reset before acting")
         g.step(action)
-        while not g.done and g.to_act == 1:
-            if self._opponent is None:
-                move = self._opponent_rng.choice(np.flatnonzero(g.legal()))
-            else:
-                move = self._opponent(g.obs(), g.legal(), self._opponent_rng)
-            g.step(move)
+        try:
+            while not g.done and g.to_act == 1:
+                if self._opponent is None:
+                    move = self._opponent_rng.choice(np.flatnonzero(g.legal()))
+                else:
+                    move = self._opponent(g.obs(), g.legal(), self._opponent_rng)
+                g.step(move)
+        except Exception:
+            # A retry must never apply the caller's action to seat one.
+            self._game = None
+            raise
         reward = float(hu.payoffs([g])[0]) if g.done else 0.
         return self._view(), reward, g.done, False, {}

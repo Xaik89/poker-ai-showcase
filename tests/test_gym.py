@@ -60,3 +60,21 @@ def test_opponent_receives_only_own_view():
     assert not done
     assert list(np.flatnonzero(obs["features"][:52])) == [0, 1]
     assert obs["features"][52:104].sum() == 3
+
+
+@pytest.mark.parametrize("failure", ["illegal", "exception"])
+def test_opponent_failure_requires_reset(failure):
+    def broken(features, mask, rng):
+        if failure == "illegal":
+            return -1
+        raise TimeoutError("Opponent timed out")
+
+    env = HeadsUpEnv(broken)
+    initial, _ = env.reset(seed=12)
+    with pytest.raises(ValueError if failure == "illegal" else TimeoutError):
+        env.step(1)
+    with pytest.raises(RuntimeError, match="Reset"):
+        env.step(1)
+    replay, _ = env.reset(seed=12)
+    np.testing.assert_array_equal(initial["features"], replay["features"])
+    assert env.step(0)[1:4] == (-.5, True, False)

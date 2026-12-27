@@ -4,7 +4,8 @@ from random import Random
 import numpy as np
 import pytest
 
-from pokerlab.benchmark import Protocol, collect, digest, summarize, validate
+from pokerlab import benchmark
+from pokerlab.benchmark import Protocol, collect, digest, play, summarize, validate
 from pokerlab.env import TableEnv, sample_action
 from pokerlab.report import build, verify
 from pokerlab.variance import cross_fit, se_of
@@ -130,3 +131,83 @@ def test_rendered_trace_has_two_pots_and_no_unrevealed_cards():
     assert rewards == (2000, 1000, -3000)
     assert [len(record[0].board) for record in history] == [0, 0, 0, 3, 3, 4, 4, 5, 5]
     ElementTree.fromstring(render())
+
+
+@pytest.mark.parametrize("key", [(False, 1, "A"), (0, True, "A"), (0, 1.0, "A")])
+def test_reject_numeric_aliases_before_dealing_or_replaying(key):
+    spec = Protocol(2, seats=2)
+    with pytest.raises(ValueError, match="Invalid deal"):
+        play(spec, key)
+    rows = collect(spec)
+    rows[2]["key"] = list(key)
+    with pytest.raises(ValueError, match="Invalid deal"):
+        validate(spec, rows)
+
+
+def test_every_rotation_must_use_the_same_deal():
+    spec = Protocol(2, seats=2)
+    rows = collect(spec)
+    rows[2]["state"] = rows[4]["state"]
+    with pytest.raises(ValueError, match="one initial state"):
+        validate(spec, rows)
+
+
+def test_signed_control_and_arm_identity(monkeypatch):
+    # Scripted two-seat fixture. The field always folds. As BB both arms
+    # receive 0.5 BB. As SB the first loses 0.5 BB and the second wins 1 BB.
+    def field(turn, rng):
+        return "f", 0
+
+    def first(turn, rng):
+        return "f", 0
+
+    def second(turn, rng):
+        return "r", 40
+
+    monkeypatch.setattr(benchmark, "sample_action", field)
+    spec = Protocol(2, seats=2, policy_a="first-v1", policy_b="second-v1")
+    rows = collect(spec, first, second)
+    delta = summarize(spec, rows)["paired"]["b_minus_a"]
+    assert delta["mean"] == 75 and delta["se"] == 0
+    reverse = Protocol(2, seats=2, policy_a="second-v1", policy_b="first-v1")
+    flipped = summarize(reverse, collect(reverse, second, first))
+    assert flipped["paired"]["b_minus_a"]["mean"] == -75
+    with pytest.raises(ValueError, match="policy mismatch"):
+        validate(reverse, rows)
+    for row in rows:
+        row["key"][2] = "B" if row["key"][2] == "A" else "A"
+    with pytest.raises(ValueError, match="policy mismatch"):
+        validate(spec, rows)
+
+
+def test_replay_regenerates_field_even_for_custom_focal(monkeypatch):
+    def scripted(turn, rng):
+        return "f", 0
+
+    def field(turn, rng):
+        return "f", 0
+
+    monkeypatch.setattr(benchmark, "sample_action", field)
+    spec = Protocol(2, seats=2, policy_a="script", policy_b="script")
+    rows = collect(spec, scripted, scripted)
+    # The field acts first when the focal seat is the big blind.
+    monkeypatch.setattr(benchmark, "sample_action", lambda turn, rng: ("c", 0))
+    with pytest.raises(ValueError, match="Sampler action"):
+        validate(spec, rows)
+
+
+def test_custom_policy_ids_are_required():
+    spec = Protocol(2, seats=2)
+    def custom(turn, rng):
+        return sample_action(turn, rng)
+    with pytest.raises(ValueError, match="policy IDs"):
+        collect(spec, custom, custom)
+    with pytest.raises(ValueError, match="distinct policy IDs"):
+        collect(spec, custom, sample_action)
+
+
+def test_old_receipts_require_regeneration():
+    bundle = build(Protocol(2))
+    bundle["manifest"]["schema"] = 1
+    with pytest.raises(ValueError, match="schema"):
+        verify(bundle)

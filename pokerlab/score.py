@@ -61,6 +61,13 @@ def paired(a, b, roster):
 
 
 def trigger(tape, trigger_ids, replay, roster, replay_ids):
+    """Estimate a population delta and separately report finite-tape sampling SE.
+
+    se_bb100 combines a plug-in population variance estimate for a random tape
+    with the extra uncertainty from uniform trigger sampling without replacement.
+    It assumes independent deals and zero effect outside the trigger set.
+    For a fixed tape, only the latter uncertainty applies. It vanishes at k=N.
+    """
     tape, replay = unique(tape), unique(replay)
     check_roster(tape, roster)
     check_roster(replay, replay_ids)
@@ -83,8 +90,11 @@ def trigger(tape, trigger_ids, replay, roster, replay_ids):
         d = [number(replay[i][field])-number(tape[i][field]) for i in replay]
         m = sum(d)/k
         s2 = sum((x-m)**2 for x in d)/(k-1)
-        var = (p*(s2+m*m)-(p*m)**2)/T + p*p*s2/k*(1-k/N)
-        out[field] = {'delta_bb100': 100*p*m, 'se_bb100': 100*math.sqrt(max(0, var)),
+        tape_var = (p*s2 + p*(1-p)*m*m)/T
+        sampling_var = p*p*s2/k*(1-k/N)
+        out[field] = {'delta_bb100': 100*p*m,
+                      'se_bb100': 100*math.sqrt(tape_var + sampling_var),
+                      'fixed_tape_se_bb100': 100*math.sqrt(sampling_var),
                       'per_trigger_bb': m}
     return out
 
