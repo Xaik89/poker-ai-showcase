@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 458" role="img">
+<title>Kuhn poker | Training return and worst-case return</title>
+<rect width="920" height="458" rx="16" fill="#101d30"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#e9f1fa">
+<text x="35" y="41" font-size="23" font-weight="bold">One policy, two different tests</text>
+<text x="35" y="70" font-size="15">Kuhn poker   /   net chips per hand   /   mean and range of five training seeds</text>
+<path d="M84 374.0H854" stroke="#385169"/>
+<text x="68" y="379.0" text-anchor="end" font-size="14">-0.6</text>
+<path d="M84 329.0H854" stroke="#385169"/>
+<text x="68" y="334.0" text-anchor="end" font-size="14">-0.4</text>
+<path d="M84 284.0H854" stroke="#385169"/>
+<text x="68" y="289.0" text-anchor="end" font-size="14">-0.2</text>
+<path d="M84 239H854" stroke="#385169"/>
+<text x="68" y="244" text-anchor="end" font-size="14">0.0</text>
+<path d="M84 194.0H854" stroke="#385169"/>
+<text x="68" y="199.0" text-anchor="end" font-size="14">0.2</text>
+<path d="M84 149.0H854" stroke="#385169"/>
+<text x="68" y="154.0" text-anchor="end" font-size="14">0.4</text>
+<text x="84.0" y="404" text-anchor="middle" font-size="14">0</text>
+<text x="276.5" y="404" text-anchor="middle" font-size="14">4,000</text>
+<text x="469.0" y="404" text-anchor="middle" font-size="14">8,000</text>
+<text x="661.5" y="404" text-anchor="middle" font-size="14">12,000</text>
+<text x="854.0" y="404" text-anchor="middle" font-size="14">16,000</text>
+<text x="469" y="436" font-size="15" text-anchor="middle">Training episodes</text>
+<polygon points="84.00,210.88 132.12,146.66 180.25,136.57 276.50,131.10 372.75,129.35 469.00,129.03 565.25,128.15 661.50,127.87 757.75,127.55 854.00,127.50 854.00,127.25 757.75,127.40 661.50,127.57 565.25,127.82 469.00,128.15 372.75,128.66 276.50,129.89 180.25,134.15 132.12,144.62 84.00,210.88" fill="#53ded1" opacity=".2"/>
+<polyline points="84.00,210.88 132.12,145.64 180.25,135.30 276.50,130.34 372.75,129.07 469.00,128.57 565.25,128.01 661.50,127.71 757.75,127.51 854.00,127.40" stroke="#53ded1" stroke-width="3" fill="none"/>
+<circle cx="84.00" cy="210.88" r="4" fill="#53ded1"/>
+<circle cx="132.12" cy="145.64" r="4" fill="#53ded1"/>
+<circle cx="180.25" cy="135.30" r="4" fill="#53ded1"/>
+<circle cx="276.50" cy="130.34" r="4" fill="#53ded1"/>
+<circle cx="372.75" cy="129.07" r="4" fill="#53ded1"/>
+<circle cx="469.00" cy="128.57" r="4" fill="#53ded1"/>
+<circle cx="565.25" cy="128.01" r="4" fill="#53ded1"/>
+<circle cx="661.50" cy="127.71" r="4" fill="#53ded1"/>
+<circle cx="757.75" cy="127.51" r="4" fill="#53ded1"/>
+<circle cx="854.00" cy="127.40" r="4" fill="#53ded1"/>
+<text x="84" y="101" font-weight="bold" fill="#53ded1">Uniform opponent   +0.496</text>
+<polygon points="84.00,332.75 132.12,313.49 180.25,317.74 276.50,316.87 372.75,317.92 469.00,320.46 565.25,319.85 661.50,320.08 757.75,318.39 854.00,318.59 854.00,314.12 757.75,314.17 661.50,314.16 565.25,314.18 469.00,314.09 372.75,313.45 276.50,312.35 180.25,312.19 132.12,308.99 84.00,332.75" fill="#ffad74" opacity=".2"/>
+<polyline points="84.00,332.75 132.12,310.93 180.25,314.23 276.50,314.76 372.75,315.49 469.00,316.34 565.25,315.74 661.50,315.59 757.75,315.33 854.00,315.24" stroke="#ffad74" stroke-width="3" fill="none"/>
+<circle cx="84.00" cy="332.75" r="4" fill="#ffad74"/>
+<circle cx="132.12" cy="310.93" r="4" fill="#ffad74"/>
+<circle cx="180.25" cy="314.23" r="4" fill="#ffad74"/>
+<circle cx="276.50" cy="314.76" r="4" fill="#ffad74"/>
+<circle cx="372.75" cy="315.49" r="4" fill="#ffad74"/>
+<circle cx="469.00" cy="316.34" r="4" fill="#ffad74"/>
+<circle cx="565.25" cy="315.74" r="4" fill="#ffad74"/>
+<circle cx="661.50" cy="315.59" r="4" fill="#ffad74"/>
+<circle cx="757.75" cy="315.33" r="4" fill="#ffad74"/>
+<circle cx="854.00" cy="315.24" r="4" fill="#ffad74"/>
+<text x="434" y="101" font-weight="bold" fill="#ffad74">Exact best response   -0.339</text>
+</g></svg>
