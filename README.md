@@ -2,7 +2,9 @@
 
 A research project on no-limit Texas Hold'em: training agents for an imperfect-information game, measuring them honestly, and detecting bots.
 
-**The code is private.** This page describes the work and some results. Strategies, model weights, training code, search code and data are not published. I can walk through the design in an interview.
+**[Run the offline examples →](examples/)** Compare two agents on matched cases, generate a confidence-interval report, or train a three-card Kuhn poker policy and check both players against exact best responses. The examples include an optional batched PyTorch evaluator and [tests](examples/test_lab.py).
+
+The Hold'em research system remains private. The examples are standalone teaching implementations with synthetic data. The results below come from the private system.
 
 ## What it covers
 

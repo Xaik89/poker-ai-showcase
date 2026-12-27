@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="252" viewBox="0 0 760 252" role="img" aria-labelledby="title desc">
+  <title id="title">Kuhn poker best-response gap after 1 to 10,000 rounds</title>
+  <desc id="desc">The gap in net chips falls from 0.916667 to 0.004636. Both axes use log scales.</desc>
+  <rect width="760" height="252" rx="12" fill="#102b39"/>
+  <g font-family="system-ui,sans-serif" fill="#eef9f7">
+    <text x="26" y="31" font-size="18" font-weight="bold">Best-response gap · Kuhn poker</text>
+    <text x="730" y="30" font-size="13" text-anchor="end" fill="#b4cbd2">net chips · log scales</text>
+    <g stroke="#395361"><path d="M80 62H682 M80 117H682 M80 172H682"/></g>
+    <g font-size="13" fill="#b4cbd2" text-anchor="end">
+      <text x="66" y="67">1</text><text x="66" y="122">0.1</text><text x="66" y="177">0.01</text>
+    </g>
+    <path d="M80 64.08L380 132.93L530 163.07L680 190.37" fill="none" stroke="#6be2c6" stroke-width="3"/>
+    <g fill="#6be2c6"><circle cx="80" cy="64.08" r="5"/><circle cx="380" cy="132.93" r="5"/><circle cx="530" cy="163.07" r="5"/><circle cx="680" cy="190.37" r="5"/></g>
+    <g font-size="14" text-anchor="middle">
+      <text x="123" y="58">0.9167</text><text x="380" y="113">0.05135</text><text x="530" y="146">0.01454</text><text x="680" y="166">0.00464</text>
+      <g fill="#b4cbd2"><text x="80" y="228">1 round</text><text x="230" y="228">10</text><text x="380" y="228">100</text><text x="530" y="228">1,000</text><text x="680" y="228">10,000</text></g>
+    </g>
+  </g>
+</svg>
