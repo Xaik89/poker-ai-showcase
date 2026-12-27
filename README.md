@@ -43,6 +43,7 @@ Results come from my own evaluations. The unit is big blinds per 100 hands (bb/1
 
 | Question | Result | How to read it |
 |---|---|---|
+| Six-max internal match against five copies of an earlier checkpoint | +35.9 ± 3.2 over 600,000 hands | One deal seed. Both policies come from the same Pluribus-style implementation. The original Pluribus system did not participate. |
 | Heads-up agent with river search against Slumbot, a public benchmark bot | +0.49 ± 5.09 over 64,000 hands | Statistically indistinguishable from break-even |
 | Six-max policy with search, against five copies of an external bot that also searches | +5.61 ± 0.49 on average over six stack depths, 116,000 deals | A win against this opponent; the search used the external bot's engine and a model of its play |
 | Does the same search still help against a player who calls too much? | −6.92 ± 1.93 compared with playing without search | No. The gain did not carry over to this opponent |
