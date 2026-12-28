@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="680" viewBox="0 0 960 680" role="img"><title>Sizing and policy modules by street. The training critics estimate values per seat and hand.</title>
+<rect x="1" y="1" width="958" height="678" rx="8" fill="#fff" stroke="#c8d3df"/>
+<rect x="26" y="24" width="5" height="56" rx="1" fill="#ef8f22" stroke="none" stroke-width="1.5"/>
+<text x="45" y="39" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#435971" font-weight="700" text-anchor="start">UNIVERSALNET    /    MODEL ARCHITECTURE</text>
+<text x="44" y="78" font-family="Arial, Helvetica, sans-serif" font-size="31" fill="#172b42" font-weight="700" text-anchor="start">The betting round selects the policy network</text>
+<rect x="26" y="187" width="191" height="190" rx="5" fill="#fff" stroke="#1559ad" stroke-width="1.5"/>
+<rect x="26" y="187" width="5" height="190" rx="1" fill="#1559ad" stroke="none" stroke-width="1.5"/>
+<text x="44" y="219" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#172b42" font-weight="700" text-anchor="start">State features</text>
+<text x="44" y="249" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">Visible cards</text>
+<text x="44" y="274" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">Public history</text>
+<text x="44" y="299" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">Seat and stacks</text>
+<text x="44" y="324" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">Pot and bets</text>
+<path d="M217 281H238V199H245 M238 281V368H245" fill="none" stroke="#566f89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M242 199L256 199" fill="none" stroke="#566f89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M262 199L251.95602165656462 194.51463501634473L251.95602165656462 203.48536498365527Z" fill="#566f89" stroke="#566f89" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M242 368L256 368" fill="none" stroke="#566f89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M262 368L251.95602165656462 363.51463501634476L251.95602165656462 372.48536498365524Z" fill="#566f89" stroke="#566f89" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="266" y="109" width="427" height="151" rx="6" fill="#eff6ff" stroke="#1559ad" stroke-width="1.5"/>
+<text x="283" y="137" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#1559ad" font-weight="700" text-anchor="start">PREFLOP    /    169 HAND CLASSES</text>
+<rect x="282" y="155" width="154" height="86" rx="5" fill="#fff" stroke="#1559ad" stroke-width="1.5"/>
+<rect x="282" y="155" width="5" height="86" rx="1" fill="#1559ad" stroke="none" stroke-width="1.5"/>
+<text x="300" y="187" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#172b42" font-weight="700" text-anchor="start">Sizing MLP</text>
+<text x="300" y="217" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">Raise size</text>
+<path d="M438 198L458 198" fill="none" stroke="#566f89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M464 198L453.9560216565646 193.51463501634473L453.9560216565646 202.48536498365527Z" fill="#566f89" stroke="#566f89" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="467" y="155" width="210" height="86" rx="5" fill="#fff" stroke="#1559ad" stroke-width="1.5"/>
+<rect x="467" y="155" width="5" height="86" rx="1" fill="#1559ad" stroke="none" stroke-width="1.5"/>
+<text x="485" y="187" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#172b42" font-weight="700" text-anchor="start">Policy network</text>
+<text x="485" y="217" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">4 residual blocks</text>
+<rect x="266" y="278" width="427" height="151" rx="6" fill="#edf8f6" stroke="#007663" stroke-width="1.5"/>
+<text x="283" y="306" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#007663" font-weight="700" text-anchor="start">POSTFLOP    /    FLOP, TURN AND RIVER</text>
+<rect x="282" y="324" width="154" height="86" rx="5" fill="#fff" stroke="#007663" stroke-width="1.5"/>
+<rect x="282" y="324" width="5" height="86" rx="1" fill="#007663" stroke="none" stroke-width="1.5"/>
+<text x="300" y="356" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#172b42" font-weight="700" text-anchor="start">Sizing MLP</text>
+<text x="300" y="386" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">Bet and raise</text>
+<path d="M438 367L458 367" fill="none" stroke="#566f89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M464 367L453.9560216565646 362.51463501634476L453.9560216565646 371.48536498365524Z" fill="#566f89" stroke="#566f89" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="467" y="324" width="210" height="86" rx="5" fill="#fff" stroke="#007663" stroke-width="1.5"/>
+<rect x="467" y="324" width="5" height="86" rx="1" fill="#007663" stroke="none" stroke-width="1.5"/>
+<text x="485" y="356" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#172b42" font-weight="700" text-anchor="start">Policy network</text>
+<text x="485" y="386" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">Shared weights</text>
+<path d="M693 199H718V368H693" fill="none" stroke="#566f89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M718 281L732 281" fill="none" stroke="#566f89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M738 281L727.9560216565646 276.51463501634476L727.9560216565646 285.48536498365524Z" fill="#566f89" stroke="#566f89" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="741" y="187" width="193" height="190" rx="5" fill="#fff" stroke="#1559ad" stroke-width="1.5"/>
+<rect x="741" y="187" width="5" height="190" rx="1" fill="#1559ad" stroke="none" stroke-width="1.5"/>
+<text x="759" y="219" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#172b42" font-weight="700" text-anchor="start">Action logits</text>
+<text x="759" y="249" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">Fold</text>
+<text x="759" y="274" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">Check or call</text>
+<text x="759" y="299" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">Bet or raise</text>
+<text x="759" y="324" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">All-in</text>
+<rect x="26" y="469" width="908" height="185" rx="6" fill="#f5f2fb" stroke="#6840ac" stroke-width="1.5"/>
+<text x="43" y="497" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#6840ac" font-weight="700" text-anchor="start">TRAINING    /    CONTINUATION VALUES BY SEAT AND HAND</text>
+<rect x="45" y="515" width="420" height="117" rx="5" fill="#fff" stroke="#6840ac" stroke-width="1.5"/>
+<rect x="45" y="515" width="5" height="117" rx="1" fill="#6840ac" stroke="none" stroke-width="1.5"/>
+<text x="63" y="547" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#172b42" font-weight="700" text-anchor="start">V    ·    Responder’s hand</text>
+<text x="63" y="577" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">Expected payoff when this player</text>
+<text x="63" y="602" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">plays a best response.</text>
+<rect x="495" y="515" width="420" height="117" rx="5" fill="#fff" stroke="#6840ac" stroke-width="1.5"/>
+<rect x="495" y="515" width="5" height="117" rx="1" fill="#6840ac" stroke="none" stroke-width="1.5"/>
+<text x="513" y="547" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#172b42" font-weight="700" text-anchor="start">D    ·    Policy player’s hand</text>
+<text x="513" y="577" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">Contribution to what other players</text>
+<text x="513" y="602" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">can earn by changing their play.</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="708" viewBox="0 0 960 708" role="img"><title>Training resolves terminal branches and estimates continuations. Separate objectives update the policy and critics.</title>
+<rect x="1" y="1" width="958" height="706" rx="8" fill="#fff" stroke="#c8d3df"/>
+<rect x="26" y="24" width="5" height="56" rx="1" fill="#ef8f22" stroke="none" stroke-width="1.5"/>
+<text x="45" y="39" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#435971" font-weight="700" text-anchor="start">UNIVERSALNET    /    TRAINING ITERATION</text>
+<text x="44" y="78" font-family="Arial, Helvetica, sans-serif" font-size="31" fill="#172b42" font-weight="700" text-anchor="start">How alternative actions teach the policy</text>
+<rect x="26" y="110" width="265" height="99" rx="5" fill="#fff" stroke="#1559ad" stroke-width="1.5"/>
+<rect x="26" y="110" width="5" height="99" rx="1" fill="#1559ad" stroke="none" stroke-width="1.5"/>
+<text x="44" y="142" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#172b42" font-weight="700" text-anchor="start">Sample tables</text>
+<text x="44" y="172" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">Vary seats and stacks</text>
+<path d="M293 160L382 160" fill="none" stroke="#566f89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M388 160L377.9560216565646 155.51463501634473L377.9560216565646 164.48536498365527Z" fill="#566f89" stroke="#566f89" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="341" y="147" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#435971" font-weight="600" text-anchor="middle">States</text>
+<rect x="391" y="110" width="543" height="99" rx="5" fill="#fff" stroke="#1559ad" stroke-width="1.5"/>
+<rect x="391" y="110" width="5" height="99" rx="1" fill="#1559ad" stroke="none" stroke-width="1.5"/>
+<text x="409" y="142" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#172b42" font-weight="700" text-anchor="start">Expand the betting tree</text>
+<text x="409" y="172" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">Track the hand ranges that reach each decision.</text>
+<path d="M663 210V239H236 M663 239H723" fill="none" stroke="#566f89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M236 239L236 262" fill="none" stroke="#566f89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M236 268L240.48536498365527 257.9560216565646L231.51463501634473 257.9560216565646Z" fill="#566f89" stroke="#566f89" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M723 239L723 262" fill="none" stroke="#566f89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M723 268L727.4853649836552 257.9560216565646L718.5146350163448 257.9560216565646Z" fill="#566f89" stroke="#566f89" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="26" y="271" width="420" height="119" rx="5" fill="#fff" stroke="#007663" stroke-width="1.5"/>
+<rect x="26" y="271" width="5" height="119" rx="1" fill="#007663" stroke="none" stroke-width="1.5"/>
+<text x="44" y="303" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#172b42" font-weight="700" text-anchor="start">Hand ends</text>
+<text x="44" y="333" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">Resolve the fold or showdown.</text>
+<text x="44" y="358" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">Return the net payoff per seat.</text>
+<rect x="514" y="271" width="420" height="119" rx="5" fill="#fff" stroke="#6840ac" stroke-width="1.5"/>
+<rect x="514" y="271" width="5" height="119" rx="1" fill="#6840ac" stroke="none" stroke-width="1.5"/>
+<text x="532" y="303" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#172b42" font-weight="700" text-anchor="start">Play continues</text>
+<text x="532" y="333" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">Use V and D to estimate how later</text>
+<text x="532" y="358" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">streets affect this decision.</text>
+<path d="M236 391V418H723V391" fill="none" stroke="#566f89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M480 418L480 435" fill="none" stroke="#566f89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M480 441L484.48536498365524 430.9560216565646L475.51463501634476 430.9560216565646Z" fill="#566f89" stroke="#566f89" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="26" y="444" width="908" height="191" rx="6" fill="#f5f2fb" stroke="#6840ac" stroke-width="1.5"/>
+<text x="43" y="472" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#6840ac" font-weight="700" text-anchor="start">BACKWARD PASS    /    ESTIMATE PROFITABLE DEVIATIONS</text>
+<rect x="45" y="493" width="411" height="122" rx="5" fill="#fff" stroke="#6840ac" stroke-width="1.5"/>
+<rect x="45" y="493" width="5" height="122" rx="1" fill="#6840ac" stroke="none" stroke-width="1.5"/>
+<text x="63" y="525" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#172b42" font-weight="700" text-anchor="start">Policy update</text>
+<text x="63" y="555" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">Compare the legal actions and reduce</text>
+<text x="63" y="580" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">the gain from an opponent’s response.</text>
+<rect x="504" y="493" width="410" height="122" rx="5" fill="#fff" stroke="#6840ac" stroke-width="1.5"/>
+<rect x="504" y="493" width="5" height="122" rx="1" fill="#6840ac" stroke="none" stroke-width="1.5"/>
+<text x="522" y="525" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#172b42" font-weight="700" text-anchor="start">Critic update</text>
+<text x="522" y="555" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">Fit V and D to separate targets</text>
+<text x="522" y="580" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">computed on the next street.</text>
+<path d="M250 636V668H710V636" fill="none" stroke="#566f89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="287" y="652" width="386" height="34" rx="0" fill="white" stroke="none" stroke-width="1.5"/>
+<text x="480" y="675" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#172b42" font-weight="700" text-anchor="middle">Optimizer step and weight averaging</text>
+</svg>

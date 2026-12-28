@@ -1,24 +1,10 @@
 # UniversalNet research notes
 
-I want to know how far one network can generalize across poker games. Two tables can have identical cards and very different decisions because the number of players, stack sizes or payout rules changed. The experiment is to give one model that context and measure each slice separately.
+I want to know how far one policy can generalize across poker games. Two tables can have identical cards and very different decisions because the number of players, stack sizes or payout rules changed. The experiment is to give one model that context and measure each slice separately.
 
-## What “one network” means here
+## What one policy means here
 
-```mermaid
-flowchart LR
-  A[Visible cards and public history] --> C[Shared network]
-  B[Table context and objective] --> C
-  C --> D[Legal action distribution]
-  D --> E[Offline simulator]
-  E --> A
-  E --> F[Training signal]
-  F --> C
-  C --> G[Frozen checkpoint]
-  G --> H[Matched opponent panel]
-  G --> I[Best response probes]
-```
-
-This diagram shows the research design. The published Gymnasium example fixes two players and 200 BB. Our research covers tables with two to six seats. A single heads-up network has been evaluated across five stack sizes. Extending that result to different seat counts and tournament payouts is ongoing. Chip returns and prize equity require separate evaluation.
+The [model architecture](architecture.md) combines specialized modules in one checkpoint. The public Gymnasium example fixes two players and 200 BB. Our research covers tables with two to six seats. Testing generalization to different player counts and tournament payouts is ongoing. Chip returns and prize equity require separate evaluation.
 
 We have tested two training approaches. One uses self-play and compares successive policies. Another trains against estimates of what a best response could earn. On small games we can enumerate responses and measure the error of an approximation. On full Hold’em the critic and the opponent can both miss weaknesses. We keep the match score and the response probe separate.
 

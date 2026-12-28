@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="596" viewBox="0 0 960 596" role="img"><title>Game engine and policy interact. Training updates the policy. Evaluation compares frozen checkpoints.</title>
+<rect x="1" y="1" width="958" height="594" rx="8" fill="#fff" stroke="#c8d3df"/>
+<rect x="26" y="24" width="5" height="56" rx="1" fill="#ef8f22" stroke="none" stroke-width="1.5"/>
+<text x="45" y="39" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#435971" font-weight="700" text-anchor="start">UNIVERSALNET    /    SYSTEM OVERVIEW</text>
+<text x="44" y="78" font-family="Arial, Helvetica, sans-serif" font-size="31" fill="#172b42" font-weight="700" text-anchor="start">From a decision to a tested policy</text>
+<rect x="26" y="111" width="908" height="198" rx="6" fill="#eff6ff" stroke="#1559ad" stroke-width="1.5"/>
+<text x="43" y="139" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#1559ad" font-weight="700" text-anchor="start">01    SIMULATION</text>
+<rect x="46" y="160" width="218" height="97" rx="5" fill="#fff" stroke="#1559ad" stroke-width="1.5"/>
+<rect x="46" y="160" width="5" height="97" rx="1" fill="#1559ad" stroke="none" stroke-width="1.5"/>
+<text x="64" y="192" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#172b42" font-weight="700" text-anchor="start">Game engine</text>
+<text x="64" y="222" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">Deal and track state</text>
+<rect x="368" y="160" width="224" height="97" rx="5" fill="#fff" stroke="#1559ad" stroke-width="1.5"/>
+<rect x="368" y="160" width="5" height="97" rx="1" fill="#1559ad" stroke="none" stroke-width="1.5"/>
+<text x="386" y="192" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#172b42" font-weight="700" text-anchor="start">Neural policy</text>
+<text x="386" y="222" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">Size and score moves</text>
+<rect x="696" y="160" width="218" height="97" rx="5" fill="#fff" stroke="#1559ad" stroke-width="1.5"/>
+<rect x="696" y="160" width="5" height="97" rx="1" fill="#1559ad" stroke="none" stroke-width="1.5"/>
+<text x="714" y="192" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#172b42" font-weight="700" text-anchor="start">Action selection</text>
+<text x="714" y="222" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">Mask illegal moves</text>
+<path d="M265 209L359 209" fill="none" stroke="#566f89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M365 209L354.9560216565646 204.51463501634473L354.9560216565646 213.48536498365527Z" fill="#566f89" stroke="#566f89" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="316" y="195" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#435971" font-weight="600" text-anchor="middle">Features</text>
+<path d="M593 209L687 209" fill="none" stroke="#566f89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M693 209L682.9560216565646 204.51463501634473L682.9560216565646 213.48536498365527Z" fill="#566f89" stroke="#566f89" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="644" y="195" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#435971" font-weight="600" text-anchor="middle">Logits</text>
+<path d="M805 258V283H155" fill="none" stroke="#566f89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M155 283L155 266" fill="none" stroke="#566f89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M155 260L150.51463501634473 270.0439783434354L159.48536498365527 270.0439783434354Z" fill="#566f89" stroke="#566f89" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="392" y="269" width="176" height="27" rx="1" fill="#eff6ff" stroke="none" stroke-width="1.5"/>
+<text x="480" y="289" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1559ad" font-weight="700" text-anchor="middle">Legal action</text>
+<rect x="26" y="381" width="386" height="188" rx="6" fill="#f5f2fb" stroke="#6840ac" stroke-width="1.5"/>
+<text x="43" y="409" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#6840ac" font-weight="700" text-anchor="start">02    TRAINING</text>
+<rect x="548" y="381" width="386" height="188" rx="6" fill="#edf8f6" stroke="#007663" stroke-width="1.5"/>
+<text x="565" y="409" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#007663" font-weight="700" text-anchor="start">03    EVALUATION</text>
+<path d="M108 310L108 372" fill="none" stroke="#566f89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M108 378L112.48536498365527 367.9560216565646L103.51463501634473 367.9560216565646Z" fill="#566f89" stroke="#566f89" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="121" y="350" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#435971" font-weight="600" text-anchor="start">Game tree</text>
+<path d="M337 381V345H466" fill="none" stroke="#566f89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M466 345L466 318" fill="none" stroke="#566f89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M466 312L461.51463501634476 322.0439783434354L470.48536498365524 322.0439783434354Z" fill="#566f89" stroke="#566f89" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="349" y="369" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#435971" font-weight="600" text-anchor="start">Updated weights</text>
+<rect x="46" y="429" width="346" height="119" rx="5" fill="#fff" stroke="#6840ac" stroke-width="1.5"/>
+<rect x="46" y="429" width="5" height="119" rx="1" fill="#6840ac" stroke="none" stroke-width="1.5"/>
+<text x="64" y="461" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#172b42" font-weight="700" text-anchor="start">Exploitability descent</text>
+<text x="64" y="491" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">Estimate opponent responses.</text>
+<text x="64" y="516" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">Update policy and critics.</text>
+<rect x="568" y="429" width="346" height="119" rx="5" fill="#fff" stroke="#007663" stroke-width="1.5"/>
+<rect x="568" y="429" width="5" height="119" rx="1" fill="#007663" stroke="none" stroke-width="1.5"/>
+<text x="586" y="461" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#172b42" font-weight="700" text-anchor="start">Matches and probes</text>
+<text x="586" y="491" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">Replay identical deals.</text>
+<text x="586" y="516" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">Probe for weaknesses.</text>
+<path d="M414 490L539 490" fill="none" stroke="#566f89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M545 490L534.9560216565646 485.51463501634476L534.9560216565646 494.48536498365524Z" fill="#566f89" stroke="#566f89" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="480" y="458" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#435971" font-weight="600" text-anchor="middle">Frozen</text>
+<text x="480" y="478" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#435971" font-weight="600" text-anchor="middle">checkpoint</text>
+</svg>

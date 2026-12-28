@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="645" viewBox="0 0 960 645" role="img"><title>The agent acts four times. It wins 24 BB after investing 12 BB for a terminal reward of 12 BB.</title>
+<rect x="1" y="1" width="958" height="643" rx="8" fill="#fff" stroke="#c8d3df"/>
+<rect x="26" y="24" width="5" height="56" rx="1" fill="#ef8f22" stroke="none" stroke-width="1.5"/>
+<text x="45" y="39" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#435971" font-weight="700" text-anchor="start">GYMNASIUM    /    HEADS-UP HOLD’EM</text>
+<text x="44" y="78" font-family="Arial, Helvetica, sans-serif" font-size="31" fill="#172b42" font-weight="700" text-anchor="start">One episode is one hand</text>
+<rect x="26" y="110" width="908" height="154" rx="6" fill="#eff6ff" stroke="#1559ad" stroke-width="1.5"/>
+<text x="43" y="138" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#1559ad" font-weight="700" text-anchor="start">DECISION LOOP    /    AFTER RESET</text>
+<rect x="45" y="158" width="239" height="84" rx="5" fill="#fff" stroke="#1559ad" stroke-width="1.5"/>
+<rect x="45" y="158" width="5" height="84" rx="1" fill="#1559ad" stroke="none" stroke-width="1.5"/>
+<text x="63" y="190" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#172b42" font-weight="700" text-anchor="start">Observation</text>
+<text x="63" y="220" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">690 features + mask</text>
+<path d="M285 200L352 200" fill="none" stroke="#566f89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M358 200L347.9560216565646 195.51463501634473L347.9560216565646 204.48536498365527Z" fill="#566f89" stroke="#566f89" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="361" y="158" width="239" height="84" rx="5" fill="#fff" stroke="#1559ad" stroke-width="1.5"/>
+<rect x="361" y="158" width="5" height="84" rx="1" fill="#1559ad" stroke="none" stroke-width="1.5"/>
+<text x="379" y="190" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#172b42" font-weight="700" text-anchor="start">Agent decision</text>
+<text x="379" y="220" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">Select a legal action</text>
+<path d="M602 200L669 200" fill="none" stroke="#566f89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M675 200L664.9560216565646 195.51463501634473L664.9560216565646 204.48536498365527Z" fill="#566f89" stroke="#566f89" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="678" y="158" width="236" height="84" rx="5" fill="#fff" stroke="#1559ad" stroke-width="1.5"/>
+<rect x="678" y="158" width="5" height="84" rx="1" fill="#1559ad" stroke="none" stroke-width="1.5"/>
+<text x="696" y="190" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#172b42" font-weight="700" text-anchor="start">Environment step</text>
+<text x="696" y="220" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#435971" font-weight="400" text-anchor="start">Advance opponent</text>
+<text x="28" y="311" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#435971" font-weight="700" text-anchor="start">REPLAY    /    SEAT ZERO HOLDS A♠ A♦</text>
+<rect x="26" y="337" width="197" height="177" rx="5" fill="#fff" stroke="#1559ad" stroke-width="1.5"/>
+<rect x="26" y="337" width="197" height="43" rx="3" fill="#1559ad" stroke="none" stroke-width="1.5"/>
+<text x="124" y="367" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="white" font-weight="700" text-anchor="middle">Preflop</text>
+<text x="124" y="414" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#435971" font-weight="400" text-anchor="middle">Pot 1.5 BB</text>
+<text x="124" y="450" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#172b42" font-weight="700" text-anchor="middle">Raise half pot</text>
+<text x="124" y="487" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1559ad" font-weight="700" text-anchor="middle">Reward 0</text>
+<path d="M228 426L251 426" fill="none" stroke="#566f89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M257 426L246.95602165656462 421.51463501634476L246.95602165656462 430.48536498365524Z" fill="#566f89" stroke="#566f89" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="263" y="337" width="197" height="177" rx="5" fill="#fff" stroke="#1559ad" stroke-width="1.5"/>
+<rect x="263" y="337" width="197" height="43" rx="3" fill="#1559ad" stroke="none" stroke-width="1.5"/>
+<text x="361" y="367" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="white" font-weight="700" text-anchor="middle">Flop</text>
+<text x="361" y="414" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#435971" font-weight="400" text-anchor="middle">Pot 4 BB</text>
+<text x="361" y="450" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#172b42" font-weight="700" text-anchor="middle">Check</text>
+<text x="361" y="487" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1559ad" font-weight="700" text-anchor="middle">Reward 0</text>
+<path d="M465 426L488 426" fill="none" stroke="#566f89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M494 426L483.9560216565646 421.51463501634476L483.9560216565646 430.48536498365524Z" fill="#566f89" stroke="#566f89" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="500" y="337" width="197" height="177" rx="5" fill="#fff" stroke="#1559ad" stroke-width="1.5"/>
+<rect x="500" y="337" width="197" height="43" rx="3" fill="#1559ad" stroke="none" stroke-width="1.5"/>
+<text x="598" y="367" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="white" font-weight="700" text-anchor="middle">Turn</text>
+<text x="598" y="414" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#435971" font-weight="400" text-anchor="middle">Pot 6 BB</text>
+<text x="598" y="450" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#172b42" font-weight="700" text-anchor="middle">Raise pot</text>
+<text x="598" y="487" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1559ad" font-weight="700" text-anchor="middle">Reward 0</text>
+<path d="M702 426L725 426" fill="none" stroke="#566f89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M731 426L720.9560216565646 421.51463501634476L720.9560216565646 430.48536498365524Z" fill="#566f89" stroke="#566f89" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="737" y="337" width="197" height="177" rx="5" fill="#fff" stroke="#007663" stroke-width="1.5"/>
+<rect x="737" y="337" width="197" height="43" rx="3" fill="#007663" stroke="none" stroke-width="1.5"/>
+<text x="835" y="367" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="white" font-weight="700" text-anchor="middle">River</text>
+<text x="835" y="414" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#435971" font-weight="400" text-anchor="middle">Pot 24 BB</text>
+<text x="835" y="450" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#172b42" font-weight="700" text-anchor="middle">Check</text>
+<text x="835" y="487" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#007663" font-weight="700" text-anchor="middle">Reward +12 BB</text>
+<rect x="26" y="541" width="908" height="78" rx="5" fill="#edf8f6" stroke="#007663" stroke-width="1.5"/>
+<text x="46" y="573" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#007663" font-weight="700" text-anchor="start">TERMINAL    /    SHOWDOWN</text>
+<text x="46" y="601" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#172b42" font-weight="700" text-anchor="start">24 BB pot   −   12 BB contributed   =   +12 BB net reward</text>
+<text x="709" y="586" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#007663" font-weight="700" text-anchor="start">terminated = True</text>
+</svg>
